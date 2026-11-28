@@ -1,0 +1,16 @@
+{
+  "name": "Scientifics Lab",
+  "short_name": "Scientifics",
+  "description": "Advanced nanomaterials, specialty polymers, elastomers, and construction chemical admixtures.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071739",
+  "theme_color": "#071739",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "1024x682",
+      "type": "image/png"
+    }
+  ]
+}
