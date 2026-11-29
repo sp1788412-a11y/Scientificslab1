@@ -27,8 +27,8 @@
   <meta property="og:description" content="Precision nanomaterials, specialty polymers, elastomers, and construction chemical admixtures. Precision molecular engineering from lab bench to industrial scale.">
   <meta property="og:image" content="https://scientificslab.com/logo.png">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="682">
+  <meta property="og:image:width" content="300">
+  <meta property="og:image:height" content="165">
   <meta property="og:image:alt" content="Scientifics Lab - Advanced Materials &amp; Nanotechnology">
   <meta property="og:locale" content="en_US">
 
@@ -364,7 +364,7 @@
   <header class="hd">
     <div class="hd-container">
       <a href="#home" class="brand" aria-label="Scientifics Lab Home">
-        <img src="logo.png" alt="Scientifics Lab logo" class="brand-logo" width="66" height="44" decoding="async">
+        <img src="logo.png" alt="Scientifics Lab logo" class="brand-logo" width="80" height="44" decoding="async">
         <div class="brand-text">
           <span class="brand-name">SCIENTIFICS LAB</span>
           <small class="brand-sub">Advanced Materials &amp; Nanotechnology</small>
@@ -412,7 +412,7 @@
       <!-- Hero Section -->
       <div class="hero">
         <canvas id="hero-canvas" class="hero-canvas"></canvas>
-        <img class="hv" src="assets/images/hero-poster.jpg" alt="" width="1280" height="720" fetchpriority="high" decoding="async" aria-hidden="true">
+        <img class="hv" src="assets/images/hero-poster.jpg" alt="" width="640" height="360" fetchpriority="high" decoding="async" aria-hidden="true">
         
         <div class="hero-content">
           <div class="eb">Nanoscale Innovation &amp; Specialty Polymers</div>
@@ -794,7 +794,7 @@
     <footer class="ft">
       <div class="fg">
         <div>
-          <img src="logo.png" alt="Scientifics Lab" width="60" height="40" loading="lazy" decoding="async" style="height:40px;width:auto;border-radius:8px;">
+          <img src="logo.png" alt="Scientifics Lab" width="73" height="40" loading="lazy" decoding="async" style="height:40px;width:auto;border-radius:8px;">
           <p>
             <strong style="color:var(--tx);font-family:var(--hf)">SCIENTIFICS LAB</strong><br>
             Scientific Chemicals R&amp;D Laboratory<br>
@@ -1151,7 +1151,7 @@ var SPECS = {"oxide": {"title": "Metal Oxide Nanoparticles", "category": "Nanoma
     var badgeLabel = p.c === 0 ? 'Nanoscale' : (p.c === 1 ? 'Polymer' : 'Additive');
     return '<article class="card pc rv">' +
       '<div class="ph">' +
-        '<img src="' + p.i + '" alt="' + p.n + ' sample" width="640" height="400" loading="lazy" decoding="async">' +
+        '<img src="' + p.i + '" alt="' + p.n + ' sample" width="640" height="360" loading="lazy" decoding="async">' +
         '<span class="pb" role="img" aria-label="Scientifics Lab Logo"></span>' +
         '<span class="ph-badge">' + badgeLabel + '</span>' +
       '</div>' +
@@ -1384,7 +1384,7 @@ var SPECS = {"oxide": {"title": "Metal Oxide Nanoparticles", "category": "Nanoma
       '<div class="det-layout">' +
         '<div class="det-gallery">' +
           '<div class="ph">' +
-            '<img src="' + p.i + '" alt="' + s.title + ' sample" width="640" height="480" decoding="async">' +
+            '<img src="' + p.i + '" alt="' + s.title + ' sample" width="640" height="360" decoding="async">' +
             '<span class="pb" role="img" aria-label="Scientifics Lab"></span>' +
             '<span class="ph-badge">' + s.category + '</span>' +
           '</div>' +
@@ -1645,7 +1645,7 @@ var SPECS = {"oxide": {"title": "Metal Oxide Nanoparticles", "category": "Nanoma
     animFrameId = requestAnimationFrame(drawParticles);
   }
 
-  if (canvas && ctx) {
+  if (canvas && ctx && window.innerWidth >= 768) {
     resizeCanvas();
     initParticles();
     if (!prefersReducedMotion) {
