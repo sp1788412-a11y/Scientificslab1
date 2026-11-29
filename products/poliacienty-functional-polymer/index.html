@@ -105,7 +105,9 @@
   <title>Poliacienty Functional Polymer · Scientifics Lab</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="../../assets/styles.css">
   <style>.rv { opacity: 1; transform: none; }</style>
 </head>
@@ -115,7 +117,7 @@
   <header class="hd">
     <div class="hd-container">
       <a href="../../" class="brand" aria-label="Scientifics Lab Home">
-        <img src="../../logo.png" alt="Scientifics Lab logo" class="brand-logo">
+        <img src="../../logo.png" alt="Scientifics Lab logo" class="brand-logo" width="66" height="44" decoding="async">
         <div class="brand-text">
           <span class="brand-name">SCIENTIFICS LAB</span>
           <small class="brand-sub">Advanced Materials &amp; Nanotechnology</small>
@@ -134,7 +136,7 @@
       </nav>
 
       <div class="hd-actions">
-        <button class="ib theme-btn" id="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
+        <button type="button" class="ib theme-btn" id="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
           <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
           <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
@@ -144,7 +146,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
 
-        <button class="ib mobile-menu-btn" id="mn" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="sh">
+        <button type="button" class="ib mobile-menu-btn" id="mn" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="sh">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
         </button>
       </div>
@@ -162,7 +164,7 @@
     <div class="det-layout">
       <div class="det-gallery">
         <div class="ph">
-          <img src="../../assets/images/polyac.jpg" alt="Poliacienty Functional Polymer sample">
+          <img src="../../assets/images/polyac.jpg" alt="Poliacienty Functional Polymer sample" width="640" height="400" loading="lazy" decoding="async">
           <span class="pb" role="img" aria-label="Scientifics Lab"></span>
           <span class="ph-badge">Polymers &amp; Specialty Materials</span>
         </div>
@@ -188,19 +190,19 @@
         <div class="trust-item" style="margin-top:28px;background:var(--ac-soft);border-color:rgba(11,120,204,0.25);">
           <div class="trust-icon" style="background:#FFFFFF;color:var(--ac)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div>
           <div class="trust-text">
-            <h4 style="color:var(--tx)">Certified Documentation on Request</h4>
+            <div class="trust-title" style="color:var(--tx)">Certified Documentation on Request</div>
             <p style="color:var(--tx-muted)">Safety Data Sheet (SDS) and Technical Data Sheet (TDS) available. Batch COA provided with every shipment.</p>
           </div>
         </div>
       </div>
     </div>
-    <div class="sec" style="margin-top:64px"><h2>Related Materials &amp; Polymers</h2><div class="grid"><article class="card pc"><div class="ph"><img src="../../assets/images/pvc.jpg" alt="PVC (Polyvinyl Chloride)" loading="lazy"><span class="ph-badge">Polymers &amp; Specialty Materials</span></div><div class="b"><span class="tag">Polymers &amp; Specialty Materials</span><h3>PVC (Polyvinyl Chloride)</h3><p>Polyvinyl chloride (PVC) resin and compounds for industrial use.</p><div class="pc-actions"><a class="btn g2 sm" href="../pvc-polyvinyl-chloride/">View Details</a><a class="btn sm" href="../../contact/?product=pvc">Request Quote</a></div></div></article><article class="card pc"><div class="ph"><img src="../../assets/images/afox.jpg" alt="Afoxurez Specialty Polymer" loading="lazy"><span class="ph-badge">Polymers &amp; Specialty Materials</span></div><div class="b"><span class="tag">Polymers &amp; Specialty Materials</span><h3>Afoxurez Specialty Polymer</h3><p>Fluoro-modified thermoset copolymer resin with high dielectric strength and thermal stability up to 260°C.</p><div class="pc-actions"><a class="btn g2 sm" href="../afoxurez-specialty-polymer/">View Details</a><a class="btn sm" href="../../contact/?product=afox">Request Quote</a></div></div></article><article class="card pc"><div class="ph"><img src="../../assets/images/silrub.jpg" alt="Silicone Rubber (SilRub)" loading="lazy"><span class="ph-badge">Polymers &amp; Specialty Materials</span></div><div class="b"><span class="tag">Polymers &amp; Specialty Materials</span><h3>Silicone Rubber (SilRub)</h3><p>Medical and industrial platinum-cure silicone elastomer systems (-60°C to +250°C).</p><div class="pc-actions"><a class="btn g2 sm" href="../silicone-rubber-silrub/">View Details</a><a class="btn sm" href="../../contact/?product=silrub">Request Quote</a></div></div></article></div></div>
+    <div class="sec" style="margin-top:64px"><h2>Related Materials &amp; Polymers</h2><div class="grid"><article class="card pc"><div class="ph"><img src="../../assets/images/pvc.jpg" alt="PVC (Polyvinyl Chloride)" width="640" height="400" loading="lazy" decoding="async"><span class="ph-badge">Polymers &amp; Specialty Materials</span></div><div class="b"><span class="tag">Polymers &amp; Specialty Materials</span><h3>PVC (Polyvinyl Chloride)</h3><p>Polyvinyl chloride (PVC) resin and compounds for industrial use.</p><div class="pc-actions"><a class="btn g2 sm" href="../pvc-polyvinyl-chloride/">View Details</a><a class="btn sm" href="../../contact/?product=pvc">Request Quote</a></div></div></article><article class="card pc"><div class="ph"><img src="../../assets/images/afox.jpg" alt="Afoxurez Specialty Polymer" width="640" height="400" loading="lazy" decoding="async"><span class="ph-badge">Polymers &amp; Specialty Materials</span></div><div class="b"><span class="tag">Polymers &amp; Specialty Materials</span><h3>Afoxurez Specialty Polymer</h3><p>Fluoro-modified thermoset copolymer resin with high dielectric strength and thermal stability up to 260°C.</p><div class="pc-actions"><a class="btn g2 sm" href="../afoxurez-specialty-polymer/">View Details</a><a class="btn sm" href="../../contact/?product=afox">Request Quote</a></div></div></article><article class="card pc"><div class="ph"><img src="../../assets/images/silrub.jpg" alt="Silicone Rubber (SilRub)" width="640" height="400" loading="lazy" decoding="async"><span class="ph-badge">Polymers &amp; Specialty Materials</span></div><div class="b"><span class="tag">Polymers &amp; Specialty Materials</span><h3>Silicone Rubber (SilRub)</h3><p>Medical and industrial platinum-cure silicone elastomer systems (-60°C to +250°C).</p><div class="pc-actions"><a class="btn g2 sm" href="../silicone-rubber-silrub/">View Details</a><a class="btn sm" href="../../contact/?product=silrub">Request Quote</a></div></div></article></div></div>
 
 
     <footer class="ft">
       <div class="fg">
         <div>
-          <img src="../../logo.png" alt="Scientifics Lab" style="height:40px;width:auto;border-radius:8px;">
+          <img src="../../logo.png" alt="Scientifics Lab" width="60" height="40" loading="lazy" decoding="async" style="height:40px;width:auto;border-radius:8px;">
           <p>
             <strong style="color:var(--tx);font-family:var(--hf)">SCIENTIFICS LAB</strong><br>
             Scientific Chemicals R&amp;D Laboratory<br>
@@ -209,7 +211,7 @@
         </div>
 
         <div>
-          <h4>Explore</h4>
+          <div class="ft-title">Explore</div>
           <a href="../../">Home</a>
           <a href="../../products/">Products Catalog</a>
           <a href="../../products/#catalog-index">Materials Index (A–Z)</a>
@@ -219,7 +221,7 @@
         </div>
 
         <div>
-          <h4>Technology</h4>
+          <div class="ft-title">Technology</div>
           <a href="../../rnd/">Research &amp; Development</a>
           <a href="../../applications/">Applications &amp; Industries</a>
           <a href="../../quality/">Quality &amp; TDS/SDS</a>
@@ -227,7 +229,7 @@
         </div>
 
         <div>
-          <h4>Corporate Office &amp; Lab</h4>
+          <div class="ft-title">Corporate Office &amp; Lab</div>
           <p>
             <a href="mailto:scientificslabcom@gmail.com" style="color:inherit;text-decoration:underline;font-weight:600;">scientificslabcom@gmail.com</a><br>
             <strong>Scientifics Lab Company</strong><br>
@@ -283,7 +285,7 @@
     </div>
   </div>
 
-  <button class="back-to-top" id="back-to-top" aria-label="Back to top" title="Scroll to top">
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Scroll to top">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
   </button>
 

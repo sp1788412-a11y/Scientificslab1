@@ -5,8 +5,8 @@
   --sf2: #EBF2FA;
   --tx: #071630;
   --tx-muted: #536585;
-  --tx-light: #8A9BB8;
-  --ac: #0B78CC;
+  --tx-light: #566885;
+  --ac: #0968B5;
   --ac-hover: #0860A6;
   --ac-soft: #E5F2FC;
   --cy: #00B4D8;
@@ -35,7 +35,7 @@
   --sf2: #0F254B;
   --tx: #EEF4FC;
   --tx-muted: #9BB0D0;
-  --tx-light: #6A82A8;
+  --tx-light: #8FA7CC;
   --ac: #27C6FF;
   --ac-hover: #52D4FF;
   --ac-soft: rgba(39, 198, 255, 0.12);
@@ -585,7 +585,7 @@ main {
   height: 24px;
 }
 
-.trust-text h4 {
+.trust-text h4, .trust-text .trust-title {
   margin: 0 0 2px;
   font-size: 15px;
   font-weight: 700;
@@ -1232,7 +1232,7 @@ textarea[aria-invalid="true"] + .field-error {
   height: 20px;
 }
 
-.cinfo-detail h4 {
+.cinfo-detail h4, .cinfo-detail .cinfo-title {
   margin: 0 0 4px;
   font-size: 14px;
   color: var(--tx-muted);
@@ -1281,7 +1281,7 @@ textarea[aria-invalid="true"] + .field-error {
   }
 }
 
-.ft h4 {
+.ft h4, .ft .ft-title {
   margin: 0 0 16px;
   font: 700 13px var(--hf);
   letter-spacing: 0.12em;
@@ -1592,8 +1592,8 @@ textarea[aria-invalid="true"] + .field-error {
 
 /* Scroll reveal animations */
 .rv {
-  opacity: 0;
-  transform: translateY(20px);
+  opacity: 1;
+  transform: none;
   transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
